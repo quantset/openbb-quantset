@@ -1,0 +1,30 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "market_cap_b": 3559.36,
+   "action_kind": "split",
+   "ex_date": "2024-06-10",
+   "year": null,
+   "amount": null,
+   "buybacks": null,
+   "to_factor": 10.0,
+   "for_factor": 1.0,
+   "split_ratio": 10.0,
+   "exchange": null,
+   "isin": null,
+   "record_date": null,
+   "action_type": null,
+   "ratio_num": null,
+   "ratio_den": null,
+   "cash_amount": null,
+   "face_value_from": null,
+   "face_value_to": null,
+   "raw_subject": null
+  }
+ ],
+ "next_cursor": null
+}

@@ -1,0 +1,13 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "period_end": "2026-08-26",
+   "actual_eps": 0.81,
+   "estimated_eps": 0.75,
+   "surprise_pct": 8.0
+  }
+ ],
+ "next_cursor": null
+}

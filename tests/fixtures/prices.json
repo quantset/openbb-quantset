@@ -1,0 +1,63 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:AAPL",
+   "quote_currency": "USD",
+   "date": "2026-11-10",
+   "open": 228.81,
+   "high": 232.0,
+   "low": 226.98,
+   "close": 229.93,
+   "split_adj_close": null,
+   "adj_close": 229.93,
+   "adjusted_as_of": "2026-11-12",
+   "change_pct": 0.75,
+   "volume": 63200000.0,
+   "dollar_volume": 14531576000.0,
+   "market_cap": 3471943000000.0,
+   "shares_outstanding": 15100000000.0,
+   "volume_unit": "shares",
+   "adjustment": "observed-continuous"
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "quote_currency": "USD",
+   "date": "2026-11-11",
+   "open": 230.65,
+   "high": 234.07,
+   "low": 228.8,
+   "close": 231.98,
+   "split_adj_close": null,
+   "adj_close": 231.98,
+   "adjusted_as_of": "2026-11-12",
+   "change_pct": 0.89,
+   "volume": 38000000.0,
+   "dollar_volume": 8815240000.0,
+   "market_cap": 3502898000000.0,
+   "shares_outstanding": 15100000000.0,
+   "volume_unit": "shares",
+   "adjustment": "observed-continuous"
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "quote_currency": "USD",
+   "date": "2026-11-12",
+   "open": 232.68,
+   "high": 236.1,
+   "low": 230.82,
+   "close": 233.99,
+   "split_adj_close": null,
+   "adj_close": 233.99,
+   "adjusted_as_of": "2026-11-12",
+   "change_pct": 0.87,
+   "volume": 42200000.0,
+   "dollar_volume": 9874378000.0,
+   "market_cap": 3533249000000.0,
+   "shares_outstanding": 15100000000.0,
+   "volume_unit": "shares",
+   "adjustment": "observed-continuous"
+  }
+ ],
+ "next_cursor": null
+}

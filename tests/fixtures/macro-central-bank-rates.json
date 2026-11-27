@@ -1,0 +1,36 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "bank_code": "US",
+   "central_bank": "Federal Reserve",
+   "currency": "USD",
+   "date": "2026-11-24",
+   "policy_rate_pct": 3.875,
+   "prior_rate_pct": 3.625,
+   "last_change_bps": 25.0,
+   "last_change_date": "2026-09-17"
+  },
+  {
+   "bank_code": "XM",
+   "central_bank": "European Central Bank",
+   "currency": "EUR",
+   "date": "2026-11-24",
+   "policy_rate_pct": 2.5,
+   "prior_rate_pct": 2.25,
+   "last_change_bps": 25.0,
+   "last_change_date": "2026-09-16"
+  },
+  {
+   "bank_code": "GB",
+   "central_bank": "Bank of England",
+   "currency": "GBP",
+   "date": "2026-11-23",
+   "policy_rate_pct": 4.0,
+   "prior_rate_pct": 3.75,
+   "last_change_bps": 25.0,
+   "last_change_date": "2026-11-05"
+  }
+ ],
+ "next_cursor": null
+}

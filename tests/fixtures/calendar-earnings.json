@@ -1,0 +1,30 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:MSFT",
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "date": "2026-10-28",
+   "timing": "AMC",
+   "market_cap_b": 3207.16
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "date": "2026-10-29",
+   "timing": "AMC",
+   "market_cap_b": 3533.25
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "date": "2026-11-25",
+   "timing": "AMC",
+   "market_cap_b": 3559.36
+  }
+ ],
+ "next_cursor": null
+}

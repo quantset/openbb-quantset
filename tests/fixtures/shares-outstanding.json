@@ -1,0 +1,33 @@
+{
+ "snapshot_id": "7fed3c526a2d47c6bc24cce17922d5db",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "cik": "0001045810",
+   "as_of_date": "2026-08-21",
+   "knowledge_date": "2026-08-26",
+   "shares_outstanding": 24100000000.0,
+   "form": "10-Q",
+   "accession": "0001045810-26-000075"
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "cik": "0001045810",
+   "as_of_date": "2026-05-15",
+   "knowledge_date": "2026-05-20",
+   "shares_outstanding": 24200000000.0,
+   "form": "10-Q",
+   "accession": "0001045810-26-000052"
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "cik": "0001045810",
+   "as_of_date": "2026-02-20",
+   "knowledge_date": "2026-02-25",
+   "shares_outstanding": 24300000000.0,
+   "form": "10-K",
+   "accession": "0001045810-26-000021"
+  }
+ ],
+ "next_cursor": null
+}

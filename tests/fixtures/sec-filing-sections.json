@@ -1,0 +1,17 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "cik": "0001045810",
+   "accession_number": "0001045810-26-000021",
+   "form_type": "10-K",
+   "filing_date": "2026-02-25",
+   "item": "1A",
+   "title": "Risk Factors",
+   "text": "The following risk factors should be considered in addition to the other information in this Annual Report on Form 10-K. The following risks could harm our busi",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  }
+ ],
+ "next_cursor": null
+}

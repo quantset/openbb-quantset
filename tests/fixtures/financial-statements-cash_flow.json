@@ -1,0 +1,33 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "period_end": "2026-01-25",
+   "period_start": "2025-01-27",
+   "available_at": "2026-02-26",
+   "period": "annual",
+   "period_basis": "annual",
+   "currency": "USD",
+   "values": {
+    "operating_cash_flow": 118400000000.0,
+    "capex": 3600000000.0,
+    "free_cash_flow": 114800000000.0,
+    "dividends_paid": 980000000.0,
+    "investing_cash_flow": -12400000000.0,
+    "financing_cash_flow": -89200000000.0,
+    "net_change_in_cash_and_equivalents": 16800000000.0,
+    "cash_at_beginning_of_period": 26400000000.0,
+    "cash_at_end_of_period": 43200000000.0
+   },
+   "eps_method": null,
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "concepts": {
+    "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities"
+   },
+   "quality_issues": []
+  }
+ ],
+ "next_cursor": null
+}

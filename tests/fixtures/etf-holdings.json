@@ -1,0 +1,60 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "fund_instrument_id": "us:IVV",
+   "fund_symbol": "IVV",
+   "fund_name": "iShares Core S&P 500 ETF",
+   "as_of": "2026-11-19",
+   "filing_date": null,
+   "constituent_instrument_id": "us:NVDA",
+   "ticker": "NVDA",
+   "issuer": "NVIDIA Corporation",
+   "country": "United-States",
+   "exchange": "NASDAQ",
+   "sector": "Information Technology",
+   "weight_pct": 7.18,
+   "shares": 132000000.0,
+   "market_value": 19200000000.0,
+   "isin": "US67066G1040",
+   "market_currency": "USD"
+  },
+  {
+   "fund_instrument_id": "us:IVV",
+   "fund_symbol": "IVV",
+   "fund_name": "iShares Core S&P 500 ETF",
+   "as_of": "2026-11-19",
+   "filing_date": null,
+   "constituent_instrument_id": "us:AAPL",
+   "ticker": "AAPL",
+   "issuer": "Apple Inc.",
+   "country": "United-States",
+   "exchange": "NASDAQ",
+   "sector": "Information Technology",
+   "weight_pct": 6.92,
+   "shares": 81000000.0,
+   "market_value": 18500000000.0,
+   "isin": "US0378331005",
+   "market_currency": "USD"
+  },
+  {
+   "fund_instrument_id": "us:IVV",
+   "fund_symbol": "IVV",
+   "fund_name": "iShares Core S&P 500 ETF",
+   "as_of": "2026-11-19",
+   "filing_date": null,
+   "constituent_instrument_id": "us:MSFT",
+   "ticker": "MSFT",
+   "issuer": "Microsoft Corporation",
+   "country": "United-States",
+   "exchange": "NASDAQ",
+   "sector": "Information Technology",
+   "weight_pct": 6.35,
+   "shares": 40500000.0,
+   "market_value": 17000000000.0,
+   "isin": "US5949181045",
+   "market_currency": "USD"
+  }
+ ],
+ "next_cursor": null
+}

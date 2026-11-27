@@ -1,0 +1,60 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "exchange": "NASDAQ",
+   "asset_type": "stock",
+   "security_type": "Equity",
+   "sector": "Information Technology",
+   "date": "2026-11-12",
+   "price": 145.28,
+   "open": null,
+   "high": null,
+   "low": null,
+   "change_1d_pct": null,
+   "volume": 42000000.0,
+   "market_cap_b": 3559.36,
+   "pe_ttm": 30.5
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "exchange": "NASDAQ",
+   "asset_type": "stock",
+   "security_type": "Equity",
+   "sector": "Information Technology",
+   "date": "2026-11-12",
+   "price": 233.99,
+   "open": null,
+   "high": null,
+   "low": null,
+   "change_1d_pct": null,
+   "volume": 42000000.0,
+   "market_cap_b": 3533.25,
+   "pe_ttm": 27.3
+  },
+  {
+   "instrument_id": "us:MSFT",
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "exchange": "NASDAQ",
+   "asset_type": "stock",
+   "security_type": "Equity",
+   "sector": "Information Technology",
+   "date": "2026-11-12",
+   "price": 431.65,
+   "open": null,
+   "high": null,
+   "low": null,
+   "change_1d_pct": null,
+   "volume": 42000000.0,
+   "market_cap_b": 3207.16,
+   "pe_ttm": 29.9
+  }
+ ],
+ "next_cursor": null
+}

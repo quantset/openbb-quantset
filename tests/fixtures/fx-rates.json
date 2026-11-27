@@ -1,0 +1,12 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "date": "2026-11-13",
+   "base_currency": "EUR",
+   "quote_currency": "USD",
+   "usd_per_unit": 1.062
+  }
+ ],
+ "next_cursor": null
+}

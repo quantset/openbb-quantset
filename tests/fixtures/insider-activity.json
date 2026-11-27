@@ -1,0 +1,18 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "window_start": "2025-11-12",
+   "window_end": "2026-11-12",
+   "data_through_date": "2026-09-15",
+   "instrument_latest_date": "2026-09-15",
+   "observed_buys": 1,
+   "observed_sells": 0,
+   "coverage": "partial",
+   "latest_available_filing_date": null,
+   "stale": false
+  }
+ ],
+ "next_cursor": null
+}

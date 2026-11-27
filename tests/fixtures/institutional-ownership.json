@@ -1,0 +1,63 @@
+{
+ "snapshot_id": "7fed3c526a2d47c6bc24cce17922d5db",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "holder": "BlackRock, Inc.",
+   "manager_cik": "0002012383",
+   "year": 2026,
+   "report_date": "2026-06-30",
+   "filing_date": "2026-08-07",
+   "shares": 1941918386.0,
+   "market_value_usd": 388558449933.0,
+   "portfolio_weight_pct": 5.7938,
+   "prior_shares": 1925533174.0,
+   "shares_change_qoq": 16385212.0,
+   "shares_change_qoq_pct": 0.85,
+   "position_change": "increased",
+   "pct": null,
+   "accession_number": "0002012383-26-003238",
+   "cusip": "67066G104",
+   "put_call": null
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "holder": "VANGUARD CAPITAL MANAGEMENT LLC",
+   "manager_cik": "0002100119",
+   "year": 2026,
+   "report_date": "2026-06-30",
+   "filing_date": "2026-08-13",
+   "shares": 1540816358.0,
+   "market_value_usd": 308301945072.0,
+   "portfolio_weight_pct": 6.5875,
+   "prior_shares": 1538550382.0,
+   "shares_change_qoq": 2265976.0,
+   "shares_change_qoq_pct": 0.15,
+   "position_change": "increased",
+   "pct": null,
+   "accession_number": "0002100119-26-001527",
+   "cusip": "67066G104",
+   "put_call": null
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "holder": "FMR LLC",
+   "manager_cik": "0000315066",
+   "year": 2026,
+   "report_date": "2026-06-30",
+   "filing_date": "2026-08-13",
+   "shares": 1026051548.0,
+   "market_value_usd": 205302654261.0,
+   "portfolio_weight_pct": 8.924,
+   "prior_shares": 993852968.0,
+   "shares_change_qoq": 32198580.0,
+   "shares_change_qoq_pct": 3.24,
+   "position_change": "increased",
+   "pct": null,
+   "accession_number": "0000315066-26-002260",
+   "cusip": "67066G104",
+   "put_call": null
+  }
+ ],
+ "next_cursor": null
+}

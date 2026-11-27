@@ -1,0 +1,72 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "period_end": "2026-01-25",
+   "period_start": "2025-01-27",
+   "available_at": "2026-02-26",
+   "period": "annual",
+   "period_basis": "annual",
+   "currency": "USD",
+   "values": {
+    "revenue": 215938000000.0,
+    "cost_of_revenue": 52100000000.0,
+    "gross_profit": 163838000000.0,
+    "operating_income": 135200000000.0,
+    "interest_expense": 250000000.0,
+    "pretax_income": 136100000000.0,
+    "income_taxes": 19800000000.0,
+    "net_income": 116300000000.0,
+    "ebitda": 138400000000.0,
+    "average_shares": 24600000000.0,
+    "weighted_average_basic_shares": 24450000000.0,
+    "weighted_average_diluted_shares": 24600000000.0,
+    "reported_diluted_eps": 4.73,
+    "net_income_per_average_share": 4.73
+   },
+   "eps_method": "reported_and_derived_separate",
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "concepts": {
+    "net_income": "NetIncomeLoss",
+    "revenue": "Revenues"
+   },
+   "quality_issues": []
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "period_end": "2025-01-26",
+   "period_start": "2024-01-29",
+   "available_at": "2025-02-26",
+   "period": "annual",
+   "period_basis": "annual",
+   "currency": "USD",
+   "values": {
+    "revenue": 130497000000.0,
+    "cost_of_revenue": 32600000000.0,
+    "gross_profit": 97897000000.0,
+    "operating_income": 81453000000.0,
+    "interest_expense": 257000000.0,
+    "pretax_income": 84026000000.0,
+    "income_taxes": 11146000000.0,
+    "net_income": 72880000000.0,
+    "ebitda": 83300000000.0,
+    "average_shares": 24804000000.0,
+    "weighted_average_basic_shares": 24555000000.0,
+    "weighted_average_diluted_shares": 24804000000.0,
+    "reported_diluted_eps": 2.94,
+    "net_income_per_average_share": 2.94
+   },
+   "eps_method": "reported_and_derived_separate",
+   "accession": "0001045810-25-000019",
+   "form": "10-K",
+   "concepts": {
+    "net_income": "NetIncomeLoss",
+    "revenue": "Revenues"
+   },
+   "quality_issues": []
+  }
+ ],
+ "next_cursor": null
+}

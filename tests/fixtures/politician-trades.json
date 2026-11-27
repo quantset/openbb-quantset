@@ -1,0 +1,51 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "politician": "Kevin Hern",
+   "chamber": "House",
+   "party": null,
+   "state": "OK",
+   "instrument_id": null,
+   "symbol": null,
+   "transaction_date": null,
+   "disclosure_date": "2026-11-24",
+   "transaction_type": "periodic_transaction_report",
+   "amount_range": null,
+   "amount_low": null,
+   "amount_high": null,
+   "disclosure_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+  },
+  {
+   "politician": "Daniel Meuser",
+   "chamber": "House",
+   "party": null,
+   "state": "PA",
+   "instrument_id": null,
+   "symbol": null,
+   "transaction_date": null,
+   "disclosure_date": "2026-11-24",
+   "transaction_type": "periodic_transaction_report",
+   "amount_range": null,
+   "amount_low": null,
+   "amount_high": null,
+   "disclosure_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf"
+  },
+  {
+   "politician": "Robert For Onder",
+   "chamber": "House",
+   "party": null,
+   "state": "MO",
+   "instrument_id": null,
+   "symbol": null,
+   "transaction_date": null,
+   "disclosure_date": "2026-11-24",
+   "transaction_type": "periodic_transaction_report",
+   "amount_range": null,
+   "amount_low": null,
+   "amount_high": null,
+   "disclosure_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf"
+  }
+ ],
+ "next_cursor": null
+}

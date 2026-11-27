@@ -1,0 +1,11 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "year": 2026,
+   "employee_count": 32000
+  }
+ ],
+ "next_cursor": null
+}

@@ -1,0 +1,44 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:MSFT",
+   "quote_currency": "USD",
+   "date": "2026-11-12",
+   "open": 429.31,
+   "high": 435.53,
+   "low": 425.88,
+   "close": 431.65,
+   "split_adj_close": null,
+   "adj_close": null,
+   "adjusted_as_of": null,
+   "change_pct": null,
+   "volume": 42200000.0,
+   "dollar_volume": null,
+   "market_cap": null,
+   "shares_outstanding": null,
+   "volume_unit": "shares",
+   "adjustment": "observed-continuous"
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "quote_currency": "USD",
+   "date": "2026-11-12",
+   "open": 144.34,
+   "high": 146.59,
+   "low": 143.19,
+   "close": 145.28,
+   "split_adj_close": null,
+   "adj_close": null,
+   "adjusted_as_of": null,
+   "change_pct": null,
+   "volume": 42200000.0,
+   "dollar_volume": null,
+   "market_cap": null,
+   "shares_outstanding": null,
+   "volume_unit": "shares",
+   "adjustment": "observed-continuous"
+  }
+ ],
+ "next_cursor": null
+}

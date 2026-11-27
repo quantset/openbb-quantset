@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openbb-quantset"
+version = "0.1.0"
+description = "QuantSet data provider for OpenBB: prices in 67 countries, financials for 36,000+ companies, SEC filings, ETF look-through, estimates, options and macro."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11,<4"
+authors = [{name = "QuantSet", email = "hello@quantset.dev"}]
+keywords = ["openbb", "openbb-provider", "market-data", "stock-market-api", "fundamental-data", "sec-edgar", "etf-holdings", "options", "yfinance-alternative"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["openbb-core[pandas]>=2.0.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://quantset.dev"
+Documentation = "https://quantset.dev/docs/quickstart"
+"Get a free key" = "https://quantset.dev/signup"
+Repository = "https://github.com/quantset/openbb-quantset"
+
+[project.entry-points."openbb_provider_extension"]
+quantset = "openbb_quantset:quantset_provider"
+
+[project.entry-points."openbb_core_extension"]
+quantset = "openbb_quantset.quantset_router:router"
+
+[tool.hatch.build.targets.wheel]
+packages = ["openbb_quantset"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

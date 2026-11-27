@@ -1,0 +1,36 @@
+{
+ "snapshot_id": "7fed3c526a2d47c6bc24cce17922d5db",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "year": 2026,
+   "ceoTotalComp": 36343830.0,
+   "ceoActuallyPaid": 162180936.0,
+   "neoAvgTotalComp": 14422317.0,
+   "neoAvgActuallyPaid": 57721552.0,
+   "companyTsr": 1445.67,
+   "peerTsr": 198.1
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "year": 2025,
+   "ceoTotalComp": 49866251.0,
+   "ceoActuallyPaid": 344188027.0,
+   "neoAvgTotalComp": 20343288.0,
+   "neoAvgActuallyPaid": 125583913.0,
+   "companyTsr": 1100.69,
+   "peerTsr": 168.46
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "year": 2024,
+   "ceoTotalComp": 34167902.0,
+   "ceoActuallyPaid": 234132305.0,
+   "neoAvgTotalComp": 12247411.0,
+   "neoAvgActuallyPaid": 85558057.0,
+   "companyTsr": 470.88,
+   "peerTsr": 134.78
+  }
+ ],
+ "next_cursor": null
+}

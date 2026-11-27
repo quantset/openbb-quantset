@@ -1,0 +1,112 @@
+{
+ "snapshot_id": "7fed3c526a2d47c6bc24cce17922d5db",
+ "data": [
+  {
+   "transaction_id": "0001045810-12-000045:derivative:1182504",
+   "accession": "0001045810-12-000045",
+   "transaction_kind": "derivative",
+   "instrument_id": "us:NVDA",
+   "issuer_cik": "0001045810",
+   "ticker": "NVDA",
+   "filing_date": "2012-09-21",
+   "transaction_date": "2012-09-19",
+   "form": "4",
+   "is_amendment": false,
+   "is_10b5_1": null,
+   "transaction_code": "A",
+   "acquired_disposed": "A",
+   "is_buy": null,
+   "security_title": "Stock Option (Right to Buy)",
+   "shares": 15000.0,
+   "price_per_share": 0.0,
+   "transaction_value": null,
+   "shares_after": 15000.0,
+   "ownership_type": "D",
+   "owner_count": 1,
+   "owners": [
+    {
+     "owner_cik": "0001516089",
+     "owner_name": "Burns Karen",
+     "relationship": "Officer",
+     "title": "Interim CFO"
+    }
+   ],
+   "footnotes": [
+    "EXCERCISE_DATE_FN: F4"
+   ],
+   "disclosure_quarter": "2012q3"
+  },
+  {
+   "transaction_id": "0001045810-12-000045:non_derivative:2870829",
+   "accession": "0001045810-12-000045",
+   "transaction_kind": "non_derivative",
+   "instrument_id": "us:NVDA",
+   "issuer_cik": "0001045810",
+   "ticker": "NVDA",
+   "filing_date": "2012-09-21",
+   "transaction_date": "2012-09-19",
+   "form": "4",
+   "is_amendment": false,
+   "is_10b5_1": null,
+   "transaction_code": "A",
+   "acquired_disposed": "A",
+   "is_buy": null,
+   "security_title": "Common Stock",
+   "shares": 5000.0,
+   "price_per_share": 0.0,
+   "transaction_value": 0.0,
+   "shares_after": 43863.0,
+   "ownership_type": "D",
+   "owner_count": 1,
+   "owners": [
+    {
+     "owner_cik": "0001516089",
+     "owner_name": "Burns Karen",
+     "relationship": "Officer",
+     "title": "Interim CFO"
+    }
+   ],
+   "footnotes": [
+    "TRANS_PRICEPERSHARE_FN: F1",
+    "SHRS_OWND_FOLWNG_TRANS_FN: F2"
+   ],
+   "disclosure_quarter": "2012q3"
+  },
+  {
+   "transaction_id": "0001045810-12-000045:non_derivative:2870830",
+   "accession": "0001045810-12-000045",
+   "transaction_kind": "non_derivative",
+   "instrument_id": "us:NVDA",
+   "issuer_cik": "0001045810",
+   "ticker": "NVDA",
+   "filing_date": "2012-09-21",
+   "transaction_date": "2012-09-19",
+   "form": "4",
+   "is_amendment": false,
+   "is_10b5_1": null,
+   "transaction_code": "F",
+   "acquired_disposed": "D",
+   "is_buy": null,
+   "security_title": "Common Stock",
+   "shares": 2036.0,
+   "price_per_share": 13.71,
+   "transaction_value": 27913.56,
+   "shares_after": 41827.0,
+   "ownership_type": "D",
+   "owner_count": 1,
+   "owners": [
+    {
+     "owner_cik": "0001516089",
+     "owner_name": "Burns Karen",
+     "relationship": "Officer",
+     "title": "Interim CFO"
+    }
+   ],
+   "footnotes": [
+    "TRANS_SHARES_FN: F3"
+   ],
+   "disclosure_quarter": "2012q3"
+  }
+ ],
+ "next_cursor": null
+}

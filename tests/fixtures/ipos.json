@@ -1,0 +1,63 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "accession_number": "0001493152-26-054294",
+   "cik": "0002158099",
+   "instrument_id": null,
+   "symbol": "AICP",
+   "company_name": "Compute AI Acquisition Corp.  (AICP)  (CIK 0002158099)",
+   "filer_name": "Compute AI Acquisition Corp.  (AICP)  (CIK 0002158099)",
+   "form_type": "S-1/A",
+   "filing_date": "2026-11-25",
+   "report_date": null,
+   "items": [],
+   "primary_document": "forms-1a.htm",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm",
+   "classification": "ipo",
+   "proposed_symbol": "AICP",
+   "proposed_exchange": null,
+   "price_range_low": null,
+   "price_range_high": null
+  },
+  {
+   "accession_number": "0001493152-26-054208",
+   "cik": "0001712762",
+   "instrument_id": null,
+   "symbol": null,
+   "company_name": "bioAffinity Technologies, Inc.  (BIAF, BIAFW)  (CIK 0001712762)",
+   "filer_name": "bioAffinity Technologies, Inc.  (BIAF, BIAFW)  (CIK 0001712762)",
+   "form_type": "S-1/A",
+   "filing_date": "2026-11-25",
+   "report_date": null,
+   "items": [],
+   "primary_document": "forms-1a.htm",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+   "classification": "ipo",
+   "proposed_symbol": null,
+   "proposed_exchange": null,
+   "price_range_low": null,
+   "price_range_high": null
+  },
+  {
+   "accession_number": "0001493152-26-054154",
+   "cik": "0002136449",
+   "instrument_id": null,
+   "symbol": "CSCM",
+   "company_name": "Crestone Strategic Capital Acquisition Corp  (CSCM)  (CIK 0002136449)",
+   "filer_name": "Crestone Strategic Capital Acquisition Corp  (CSCM)  (CIK 0002136449)",
+   "form_type": "S-1/A",
+   "filing_date": "2026-11-25",
+   "report_date": null,
+   "items": [],
+   "primary_document": "forms-1a.htm",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/2136449/000149315226054154/forms-1a.htm",
+   "classification": "ipo",
+   "proposed_symbol": "CSCM",
+   "proposed_exchange": null,
+   "price_range_low": null,
+   "price_range_high": null
+  }
+ ],
+ "next_cursor": null
+}

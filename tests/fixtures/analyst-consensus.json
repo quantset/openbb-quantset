@@ -1,0 +1,38 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "quote_currency": "USD",
+   "financial_currency": "USD",
+   "current_price": 149.3,
+   "target_mean_price": 242.4278,
+   "target_median_price": 240.0,
+   "target_high_price": 425.0,
+   "target_low_price": 130.0,
+   "upside_pct": 62.38,
+   "analyst_count": 59,
+   "recommendation_key": "buy",
+   "strong_buy": 10,
+   "buy": 39,
+   "hold": 12,
+   "sell": 2,
+   "strong_sell": 0,
+   "forward_pe": 8.991117,
+   "peg_ratio": 0.19,
+   "beta": 2.247,
+   "shares_short": 305326286.0,
+   "short_pct_of_float": 1.32,
+   "held_pct_insiders": 4.036,
+   "held_pct_institutions": 71.595,
+   "next_earnings_date": "2026-11-17",
+   "website": "https://www.nvidia.com",
+   "employees": 42000,
+   "business_summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It ope",
+   "observed_on": "2026-11-27"
+  }
+ ],
+ "next_cursor": null
+}

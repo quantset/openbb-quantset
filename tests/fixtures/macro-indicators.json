@@ -1,0 +1,12 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "series_id": "CPIAUCSL",
+   "date": "2026-10-01",
+   "value": 315.6,
+   "title": "Consumer price index, all urban consumers (1982-84 = 100)"
+  }
+ ],
+ "next_cursor": null
+}

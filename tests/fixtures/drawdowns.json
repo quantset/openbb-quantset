@@ -1,0 +1,36 @@
+{
+ "snapshot_id": "ae39438d169642088c7f58522d3257d3",
+ "data": [
+  {
+   "instrument_id": "us:AAPL",
+   "date": "2026-11-10",
+   "return_basis": "price",
+   "drawdown_pct": -1.2964155398153987,
+   "peak_date": "2026-10-28",
+   "segment_start_date": "2026-10-02",
+   "status": "available",
+   "adjusted_as_of": null
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "date": "2026-11-11",
+   "return_basis": "price",
+   "drawdown_pct": -0.41639836874866054,
+   "peak_date": "2026-10-28",
+   "segment_start_date": "2026-10-02",
+   "status": "available",
+   "adjusted_as_of": null
+  },
+  {
+   "instrument_id": "us:AAPL",
+   "date": "2026-11-12",
+   "return_basis": "price",
+   "drawdown_pct": 0.0,
+   "peak_date": "2026-11-12",
+   "segment_start_date": "2026-10-02",
+   "status": "available",
+   "adjusted_as_of": null
+  }
+ ],
+ "next_cursor": null
+}

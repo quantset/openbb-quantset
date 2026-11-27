@@ -1,0 +1,42 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "year": null,
+   "quarter": null,
+   "revenue": 193737000000.0,
+   "period_end": "2026-01-25",
+   "axis": "product_or_service",
+   "segment": "Data Center",
+   "operating_income": null,
+   "assets": null,
+   "capex": null
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "year": null,
+   "quarter": null,
+   "revenue": 193479000000.0,
+   "period_end": "2026-01-25",
+   "axis": "business_segment",
+   "segment": "Compute And Networking Segment",
+   "operating_income": 130141000000.0,
+   "assets": null,
+   "capex": null
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "year": null,
+   "quarter": null,
+   "revenue": 162361000000.0,
+   "period_end": "2026-01-25",
+   "axis": "product_or_service",
+   "segment": "Compute",
+   "operating_income": null,
+   "assets": null,
+   "capex": null
+  }
+ ],
+ "next_cursor": null
+}

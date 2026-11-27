@@ -1,0 +1,51 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "accession_number": "0001696841-26-000016",
+   "cik": "0001045810",
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "company_name": "NVIDIA CORP",
+   "filer_name": "NVIDIA CORP",
+   "form_type": "4",
+   "filing_date": "2026-11-23",
+   "report_date": "2026-11-19",
+   "items": [],
+   "primary_document": "wk-form4_1795470863.xml",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/wk-form4_1795470863.xml"
+  },
+  {
+   "accession_number": "0001045810-26-000090",
+   "cik": "0001045810",
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "company_name": "NVIDIA CORP",
+   "filer_name": "NVIDIA CORP",
+   "form_type": "8-K",
+   "filing_date": "2026-11-23",
+   "report_date": "2026-11-22",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "primary_document": "nvda-20261122.htm",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+  },
+  {
+   "accession_number": "0001921094-26-001223",
+   "cik": "0001045810",
+   "instrument_id": "us:NVDA",
+   "symbol": "NVDA",
+   "company_name": "NVIDIA CORP",
+   "filer_name": "NVIDIA CORP",
+   "form_type": "144",
+   "filing_date": "2026-11-19",
+   "report_date": null,
+   "items": [],
+   "primary_document": "primary_doc.xml",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001223/primary_doc.xml"
+  }
+ ],
+ "next_cursor": null
+}

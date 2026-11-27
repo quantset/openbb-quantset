@@ -1,0 +1,33 @@
+{
+ "snapshot_id": null,
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "date": "2026-11-25",
+   "short_volume": 62739216.37,
+   "short_exempt_volume": 432715.0,
+   "total_volume": 164628520.89,
+   "short_volume_ratio_pct": 38.11,
+   "markets": "B,Q,N"
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "date": "2026-11-24",
+   "short_volume": 65949349.52,
+   "short_exempt_volume": 613308.0,
+   "total_volume": 171533893.62,
+   "short_volume_ratio_pct": 38.45,
+   "markets": "B,Q,N"
+  },
+  {
+   "instrument_id": "us:NVDA",
+   "date": "2026-11-23",
+   "short_volume": 90419413.17,
+   "short_exempt_volume": 3878108.83,
+   "total_volume": 310699598.52,
+   "short_volume_ratio_pct": 29.1,
+   "markets": "B,Q,N"
+  }
+ ],
+ "next_cursor": null
+}

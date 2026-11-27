@@ -1,0 +1,56 @@
+{
+ "snapshot_id": "7fed3c526a2d47c6bc24cce17922d5db",
+ "data": [
+  {
+   "instrument_id": "us:NVDA",
+   "period_end": "2026-01-25",
+   "period_start": null,
+   "available_at": "2026-02-25",
+   "period": "annual",
+   "period_basis": "instant",
+   "currency": "USD",
+   "values": {
+    "cash_and_equivalents": 10605000000.0,
+    "total_current_assets": 125605000000.0,
+    "total_assets": 206803000000.0,
+    "total_current_liabilities": 32163000000.0,
+    "total_liabilities": 49510000000.0,
+    "total_equity": 157293000000.0,
+    "minority_interest": null,
+    "equity_including_noncontrolling_interest": null,
+    "notes_payable": null,
+    "current_portion_long_term_debt": 999000000.0,
+    "current_portion_capital_leases": null,
+    "long_term_debt": 7469000000.0,
+    "non_current_capital_leases": null,
+    "convertible_debt": null,
+    "mortgages": null,
+    "shares_outstanding": 24304000000.0,
+    "book_value_per_share": 6.47189763
+   },
+   "eps_method": null,
+   "accession": "0001045810-26-000021",
+   "form": "10-K",
+   "concepts": {
+    "accounts_payable": "AccountsPayableCurrent",
+    "cash_and_equivalents": "CashAndCashEquivalentsAtCarryingValue",
+    "current_portion_long_term_debt": "LongTermDebtCurrent",
+    "inventories": "InventoryNet",
+    "long_term_debt": "LongTermDebtNoncurrent",
+    "net_property_and_equipment": "PropertyPlantAndEquipmentNet",
+    "preferred_stock": "PreferredStockValueOutstanding",
+    "receivables": "AccountsReceivableNetCurrent",
+    "retained_earnings": "RetainedEarningsAccumulatedDeficit",
+    "shares_outstanding": "CommonStockSharesOutstanding",
+    "total_assets": "Assets",
+    "total_current_assets": "AssetsCurrent",
+    "total_current_liabilities": "LiabilitiesCurrent",
+    "total_equity": "StockholdersEquity",
+    "total_liabilities": "Liabilities",
+    "total_liabilities_and_equity": "LiabilitiesAndStockholdersEquity"
+   },
+   "quality_issues": []
+  }
+ ],
+ "next_cursor": null
+}
