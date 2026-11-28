@@ -143,7 +143,7 @@ QuantsetGovernmentTradesFetcher = make_fetcher(
 class QuantsetShortVolumeQueryParams(ShortVolumeQueryParams):
     """QuantSet daily short-sale volume reported to FINRA.
 
-    Source: https://quantset.dev/docs/api/short-interest
+    Source: https://quantset.dev/docs/api/short-volume
     """
 
     days: int = Field(default=30, description="Number of trading days, up to 252.")
@@ -159,7 +159,7 @@ class QuantsetShortVolumeData(ShortVolumeData):
 
 
 async def _short(query, credentials) -> list[dict]:
-    rows = await client.rows("/api/v1/short-interest", {"ticker": client.symbols(query.symbol)[0], "days": min(query.days, 252)}, credentials)
+    rows = await client.rows("/api/v1/short-volume", {"ticker": client.symbols(query.symbol)[0], "days": min(query.days, 252)}, credentials)
     whole = lambda value: None if value is None else int(round(value))  # noqa: E731
     return [{**row, "symbol": client.display_symbol(row), "short_volume_percent": client.ratio(row.get("short_volume_ratio_pct")),
              "short_volume": whole(row.get("short_volume")), "short_exempt_volume": whole(row.get("short_exempt_volume")),

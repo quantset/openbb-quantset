@@ -18,7 +18,7 @@ from openbb_core.provider.utils.errors import EmptyDataError, UnauthorizedError
 SANDBOX_KEY = "mw_demo"
 SIGNUP_URL = "https://quantset.dev/signup"
 PRICING_URL = "https://quantset.dev/pricing"
-USER_AGENT = "openbb-quantset/0.1.0"
+USER_AGENT = "openbb-quantset/0.1.1"
 PAGE = {"prices": 20000, "intraday": 20000, "default": 1000}
 
 

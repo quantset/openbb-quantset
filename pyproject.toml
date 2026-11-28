@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "openbb-quantset"
-version = "0.1.0"
+version = "0.1.1"
 description = "QuantSet data provider for OpenBB: prices in 67 countries, financials for 36,000+ companies, SEC filings, ETF look-through, estimates, options and macro."
 readme = "README.md"
 license = {text = "MIT"}
